@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#F8F1E8;
+    color: #40271D;
+    font-family: 'DM Sans', sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #40271D;
+    color: #F8F1E8;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+}
+.logo span{
+    color: #C99A70;
+}
+nav{
+    display: flex;
+    gap: 35px;
+}
+nav a{
+    text-decoration: none;
+    color: #F8F1E8;
+    font-size: 15px;
+    transition:0.3s ;
+}
+nav a:hover{
+    color: #D6A77B;
+}
+.intro{
+    padding: 90px 20px 65px;
+    text-align: center;
+}
+.small-heading{
+    color: #A77850;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+.intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: #40271D;
+    margin-bottom: 20px;
+}
+.intro-text {
+    max-width: 580px;
+    margin: auto;
+    color: #80685A;
+    font-size: 15px;
+    line-height: 1.9;
+}
+.cakes {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0 70px;
+}
+.heading {
+    position: relative;
+    text-align: center;
+    margin-bottom: 35px;
+}
+.heading p {
+    position: absolute;
+    left: 0;
+    color: #A77850;
+    font-size: 25px;
+}
+.heading h2 {
+    font-family: Georgia;
+    font-size: 38px;
+}
+.cake-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.cake {
+    width: 23%;
+    background-color: #FFFDF9;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+}
+.cake img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.cake h3 {
+    font-family: Georgia;
+    font-size: 19px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+.cake p {
+    color: #80685A;
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.cake h4 {
+    color: #98613D;
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.pastries {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0 70px;
+}
+.pastry-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.pastry {
+    width: 23%;
+    background-color: #FFFDF9;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+}
+
+.pastry img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.pastry h3 {
+   font-family: Georgia;
+    font-size: 19px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.pastry p {
+
+    color: #80685A;
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.pastry h4 {
+    color: #98613D;
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #40271D;
+    color: #F8F1E8;
+    text-align: center;
+    padding: 35px 15px;
+}
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+footer p {
+    font-size: 13px;
+    color: #D8C4B2;
+    margin: 8px 0;
+}
+h6{
+    color: #c78a53;
+}
+.bread {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0 70px;
+}
+.bread-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.bread-item {
+    width: 23%;
+    background-color: #FFFDF9;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+}
+.bread-item img {
+   width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.bread-item h3 {
+    font-family: Georgia;
+    font-size: 19px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+.bread-item p {
+    color: #80685A;
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.bread-item h4 {
+   color: #98613D;
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.snacks {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0 70px;
+}
+.snack-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.snack {
+    width: 23%;
+    background-color: #FFFDF9;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+}
+.snack img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.snack h3 {
+    font-family: Georgia;
+    font-size: 19px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+.snack p {
+    color: #80685A;
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.snack h4 {
+    color: #98613D;
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+

@@ -1,0 +1,182 @@
+body
+ {
+    margin: 0;
+    padding: 0;
+    background-color: #F8F1E8;
+    font-family: 'DM Sans', sans-serif;
+    color: #40271D;
+}
+header 
+{
+    background-color:#40271D;
+    color:#F8F1E8;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo
+ {
+    font-size: 30px;
+    color: #F8F1E8;
+}
+nav a 
+{
+    text-decoration: none;
+    color: #F8F1E8;
+    margin-left: 20px;
+    font-size: 16px;
+}
+nav a:hover 
+{
+    color: #D6A77B;
+}
+main 
+{
+    padding: 35px 20px;
+    text-align: center;
+}
+h2
+{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.intro 
+{
+    color: #8A6853;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 10px auto;
+}
+.contact-container 
+{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: left;
+}
+.contact-form 
+{
+    background-color: white;
+    padding: 30px;
+    width: 55%;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.contact-form h3 
+{
+    font-size: 24px;
+    margin-top: 0;
+}
+label 
+{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input, textarea, select
+{
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #D6B99B;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+textarea 
+{
+    resize: vertical;
+}
+button 
+{
+    width: 100%;
+    background-color: #70452F;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover 
+{
+    background-color: #C99A6B;
+}
+.contact-details 
+{
+    background-color: #70452F;
+    color: white;
+    padding: 30px;
+    width: 45%;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+.contact-details h3 
+{
+    font-size: 25px;
+    margin-top: 0;
+}
+.contact-details h4 
+{
+    color: #E8C39E;
+    margin-bottom: 3px;
+}
+.detail
+{
+    margin-top: 25px;
+}
+
+.map-section 
+{
+    max-width: 700px;
+    margin: 50px auto;
+}
+.map-section a 
+{
+    color: #70452F;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.map-section a:hover {
+    color: #C99A6B;
+}
+footer {
+    background-color: #40271D;
+    color: #F8F1E8;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+footer h2 {
+    margin-bottom: 5px;
+}
+footer h3 {
+    margin-top: 25px;
+}
+.social-links {
+    margin: 20px 0;
+}
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+.social-links a:hover {
+    color: #E8C39E;
+}
+.copyright {
+    border-top: 1px solid #A47A5E;
+    padding-top: 15px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
